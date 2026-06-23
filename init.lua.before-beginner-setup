@@ -1,0 +1,68 @@
+----------------------------------------------------------------
+-- Bootstrap lazy.nvim
+----------------------------------------------------------------
+vim.opt.rtp:prepend(vim.fn.stdpath("data") .. "/lazy/lazy.nvim")
+
+----------------------------------------------------------------
+-- Basic editor behavior
+----------------------------------------------------------------
+vim.opt.termguicolors = true
+vim.cmd("syntax on")
+
+----------------------------------------------------------------
+-- Indentation: 4 spaces everywhere
+----------------------------------------------------------------
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.softtabstop = 4
+vim.opt.expandtab = true
+
+-- Enforce for C files explicitly
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "c", "h" },
+  callback = function()
+    vim.opt_local.tabstop = 4
+    vim.opt_local.shiftwidth = 4
+    vim.opt_local.softtabstop = 4
+    vim.opt_local.expandtab = true
+  end,
+})
+
+----------------------------------------------------------------
+-- Plugins
+----------------------------------------------------------------
+require("lazy").setup({
+
+  ----------------------------------------------------------------
+  -- Colorscheme (great for C)
+  ----------------------------------------------------------------
+  {
+    "folke/tokyonight.nvim",
+    priority = 1000,
+    config = function()
+      vim.cmd.colorscheme("tokyonight-night")
+    end,
+  },
+
+  ----------------------------------------------------------------
+  -- Tree-sitter (modern C highlighting)
+  ----------------------------------------------------------------
+  {
+    "nvim-treesitter/nvim-treesitter",
+    build = ":TSUpdate",
+    config = function()
+      local ok, configs = pcall(require, "nvim-treesitter.configs")
+      if not ok then
+        return
+      end
+
+      configs.setup({
+        ensure_installed = { "c" },
+        highlight = {
+          enable = true,
+        },
+      })
+    end,
+  },
+
+})

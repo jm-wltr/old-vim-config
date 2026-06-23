@@ -1,0 +1,13 @@
+WRN 2026-04-03T11:58:03.724 ?.99086    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/R3ulsy/nvim.99086.0
+WRN 2026-04-03T11:58:23.555 ?.122      server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/xiz9Di/nvim.122.0
+WRN 2026-04-03T12:34:41.473 ?.6906     server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/AnPCWT/nvim.6906.0
+WRN 2026-04-03T12:36:39.540 ?.7184     server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/b9Ebcy/nvim.7184.0
+WRN 2026-04-03T12:37:09.374 ?.7252     server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/XGFMVd/nvim.7252.0
+WRN 2026-04-03T12:37:37.623 ?.7314     server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/Q8dJdB/nvim.7314.0
+WRN 2026-04-03T12:39:17.582 ?.7547     server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/xcO3Df/nvim.7547.0
+WRN 2026-04-03T13:05:14.891 ?.11152    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/rUca10/nvim.11152.0
+WRN 2026-04-03T13:09:54.337 ?.12108    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/GUtotE/nvim.12108.0
+WRN 2026-04-03T13:12:49.764 ?.12750    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/AW2TC5/nvim.12750.0
+WRN 2026-04-03T13:15:09.516 ?.13312    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/bIEmBI/nvim.13312.0
+WRN 2026-04-03T13:20:34.617 ?.14654    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/RBBmCa/nvim.14654.0
+WRN 2026-04-03T13:20:58.074 ?.14706    server_start:197: Failed to start server: operation not permitted: /var/folders/d5/j0zg4dwx1ql652cdm24q0w1r0000gn/T/nvim.jaimewalterperez/fqvpqu/nvim.14706.0
